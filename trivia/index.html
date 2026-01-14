@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+
+<html lang="en">
+    <head>
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500&display=swap" rel="stylesheet">
+        <link href="styles.css" rel="stylesheet">
+        <title>Trivia!</title>
+        <script>
+            document.addEventListener('DOMContentLoaded', function() {
+                let buttons = document.querySelectorAll('.answer_button'); // get all the answer buttons from the page
+                let feedback1 = document.getElementById('feedback_1'); // get the feedback paragraph where we show correct/incorrect
+
+                for (let i = 0; i < buttons.length; i++) { // loop through each button
+
+                  buttons[i].addEventListener('click', function (event) { // add click event to each button
+                    event.preventDefault(); // prevent form from submitting and refreshing the page
+                    let correct = this.getAttribute('data'); // check if this button has the correct answer
+
+                    if (correct === 'true') { // if the answer is correct
+                      this.style.backgroundColor = 'green'; // make button green
+                      this.style.color = 'white'; // make text white
+                      feedback1.textContent = 'Correct!'; // show "Correct!" message
+                      feedback1.style.color = 'green'; // make message green
+                    } else { // if the answer is wrong
+                      this.style.backgroundColor = 'red'; // make button red
+                      this.style.color = 'white'; // make text white
+                      feedback1.textContent = 'Incorrect'; // show "Incorrect" message
+                      feedback1.style.color = 'red'; // make message red
+                    }
+                  });
+
+                }
+
+                let input = document.getElementById('free_response_input'); // get the text input box
+                let button = document.getElementById('check_answer'); // get the check answer button
+                let feedback2 = document.getElementById('feedback_2'); // get the feedback paragraph
+                let correctAnswer = 'pacific'; // the correct answer (in lowercase)
+
+                button.addEventListener('click', (event) => { // when the button is clicked
+                  event.preventDefault(); // prevent form from submitting and refreshing the page
+
+                  let userAnswer = input.value.toString().trim().toLowerCase(); // get what the user typed, remove extra spaces, and convert to lowercase
+
+                  if (userAnswer === correctAnswer) { // check if the answer is correct
+                    input.style.backgroundColor = 'lightgreen'; // make input box green
+                    feedback2.textContent = 'Correct!'; // show "Correct!" message
+                    feedback2.style.color = 'green'; // make message green
+                  } else { // if the answer is wrong
+                    input.style.backgroundColor = 'lightcoral'; // make input box red
+                    feedback2.textContent = 'Incorrect'; // show "Incorrect" message
+                    feedback2.style.color = 'red'; // make message red
+                  }
+
+                });
+            });
+        </script>
+    </head>
+    <body>
+        <div class="header">
+            <h1>Trivia!</h1>
+        </div>
+
+        <div class="container">
+
+
+            <!-- part 1 (mulriple choice question) -->
+            <div class="section">
+                <h3>What is the capital of france?</h3>
+                <hr>
+                <form>
+                    <button class="answer_button" data="false">london</button>
+                    <button class="answer_button" data="true">paris</button>
+                    <button class="answer_button" data="false">berlin</button>
+                    <button class="answer_button" data="false">madrid</button>
+                </form>
+                <p class="feedback" id="feedback_1"></p>
+            </div>
+
+
+            <!-- part 2 (free response question) -->
+            <div class="section">
+                <h3>What is the largest ocean on Earth</h3>
+                <hr>
+                <form>
+                    <input type="text" id="free_response_input" placeholder="insert your answer here...">
+                    <button id="check_answer">check answer</button>
+                </form>
+                <p class="feedback" id="feedback_2"></p>
+            </div>
+
+
+        </div>
+    </body>
+</html>

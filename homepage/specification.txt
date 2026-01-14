@@ -1,0 +1,15 @@
+STUDENT: Andrea Cazzola
+
+DATE: Gennaio 14, 2026
+
+PAGES: 4, index(home).html, about.html, projects.html, and contact.html.
+
+HTML TAGS: nav for the menu, header for the top part, main and section for the main parts, footer for the bottom part, div to group things, a for links, button for buttons,
+           form, input, label, textarea, select for the contact form, img for pictures, ul and li for lists, h1, h2, h3 and p for text, span for small text parts,
+           table, tr, td for office hours.
+
+CSS PROPERTIES: background-color, color, font-size, margin and padding, border-radius, box-shadow, border, display, position.
+
+JAVASCRIPT: My website uses javaScript to: open the mobile menu, show alerts, count seconds on the home page, filter projects by all or year, check the contact form, show a random fun fact, open and close FAQ display parts.
+
+FILES: 6, index.html, about.html, projects.html, contact.html, styles.css, specification.txt.

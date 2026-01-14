@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+
+<head>
+    <title>./contact</title>
+    <link href="styles.css" rel="stylesheet">
+</head>
+
+
+<body>
+
+
+    <nav class="nav_bar">
+        <div class="nav_container">
+            <a class="nav_brand" href="index.html">./portfolio</a>
+            <button class="nav_toggle" id="nav_toggle">☰</button>
+            <ul class="nav_menu" id="nav_menu">
+
+                <li class="nav_item">
+                    <a class="nav_link" href="index.html">./home</a>
+                </li>
+
+                <li class="nav_item">
+                    <a class="nav_link" href="./about.html">./about</a>
+                </li>
+
+                <li class="nav_item">
+                    <a class="nav_link" href="./projects.html">./projects</a>
+                </li>
+
+                <li class="nav_item active_nav">
+                    <a class="nav_link" href="./contact.html">./contact</a>
+                </li>
+
+            </ul>
+        </div>
+    </nav>
+
+
+    <header class="page_header">
+
+        <div class="container">
+            <h1>get in touch</h1>
+            <p class="page_subtitle">let's work together on your next project</p>
+        </div>
+
+    </header>
+
+
+    <main class="container main_content">
+        <div class="row contact_layout">
+            <div class="contact_form_section mb-4">
+                <div class="card">
+                    <div class="card_body">
+                        <h2 class="card_title">send me a message</h2>
+
+
+                        <form id="./contact_form">
+
+                            <div class="form_group">
+                                <label for="name">name *</label>
+                                <input type="text" class="form_control" id="name" placeholder="your name" required>
+                                <small class="form_error" id="name_error"></small>
+                            </div>
+
+                            <div class="form_group">
+                                <label for="email">email *</label>
+                                <input type="email" class="form_control" id="email" placeholder="your.email@example.com" required>
+                                <small class="form_error" id="email_error"></small>
+                            </div>
+
+                            <div class="form_group">
+                                <label for="subject">subject</label>
+                                <select class="form_control" id="subject">
+                                    <option>general inquiry</option>
+                                    <option>project collaboration</option>
+                                    <option>job opportunity</option>
+                                    <option>other</option>
+                                </select>
+                            </div>
+
+                            <div class="form_group">
+                                <label for="message">message *</label>
+                                <textarea class="form_control" id="message" rows="5" placeholder="your message here..." required></textarea>
+                                <small class="form_error" id="message_error"></small>
+                            </div>
+
+                            <button type="submit" class="btn btn_primary btn_block">send message</button>
+
+                        </form>
+
+
+                        <div id="form_success" class="alert alert-success mt-3" style="display: none;">
+                            <strong>success!</strong> your message has been sent.
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact_info_section">
+                <div class="card">
+                    <div class="card_body">
+                        <h3 class="card_title">./contact information</h3>
+                        <hr>
+                        <dl>
+
+
+                            <dt>email:</dt>
+                            <a href="mailto:contact@mitsu.games">contact@mitsu.games</a>
+
+                            <dt>website:</dt>
+                            <a href="https://mitsu.games" target="_blank" rel="noopener noreferrer">https://mitsu.games</a>
+
+                            <dt>location:</dt>
+                            <a href="https://www.google.com/maps/place/Veneto+Italy" target="_blank" rel="noopener noreferrer">Veneto, Italy</a>
+
+
+                        </dl>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card_body">
+                        <h3 class="card_title">social media</h3>
+                        <hr>
+                        <ul class="social_links">
+
+
+                            <li><a href="https://github.com/jongobongoroad" target="_blank" rel="noopener noreferrer" class="btn btn_outline btn_block">github 1</a></li>
+
+                            <li><a href="https://github.com/mitsuhashish" target="_blank" rel="noopener noreferrer" class="btn btn_outline btn_block">github 2</a></li>
+
+                            <li><a href="https://www.linkedin.com/in/mitsuhashish" target="_blank" rel="noopener noreferrer" class="btn btn_outline btn_block">linkedin</a></li>
+
+                            <li><a href="https://x.com/mitsuhashish" target="_blank" rel="noopener noreferrer" class="btn btn_outline btn_block">twitter/x</a></li>
+
+                            <li><a href="https://itch.io/profile/mitsuhashish" target="_blank" rel="noopener noreferrer" class="btn btn_outline btn_block">itch.io 1</a></li>
+
+                            <li><a href="https://mitsuhashish.itch.io/" target="_blank" rel="noopener noreferrer" class="btn btn_outline btn_block">itch.io 2</a></li>
+
+
+                          </ul>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <div class="card_body">
+                        <h3 class="card_title">office hours</h3>
+                        <hr>
+                        <table class="hours_table">
+                            <tbody>
+                                <tr>
+
+                                    <td>monday - friday:</td>
+                                    <td>8AM - 5PM</td>
+
+                                </tr>
+                                <tr>
+
+                                    <td>saturday - sunday:</td>
+                                    <td>closed</td>
+
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+    </main>
+
+
+    <footer class="footer">
+        <p>&copy; 2026 Andrea Cazzola's portfolio. all rights reserved.</p>
+        <small>built with custom CSS, Bootstrap and JavaScript</small>
+    </footer>
+
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/css/bootstrap.min.css" integrity="sha384-TX8t27EcRE3e/ihU7zmQxVncDAy5uIKz4rEkgIXeMed4M0jlfIDPvg6uqKI2xXr2" crossorigin="anonymous">
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ho+j7jyWK8fNQe+A12Hb8AhRq26LrZ/JpcUGGOn+Y7RsweNrtN/tE3MoK7ZeZDyx" crossorigin="anonymous"></script>
+    <script>
+        document.getElementById('nav_toggle').addEventListener('click', function() {
+            document.getElementById('nav_menu').classList.toggle('nav_menu_active');
+        });
+
+
+        document.getElementById('./contact_form').addEventListener('submit', function(event) { // Form validation
+            event.preventDefault();
+
+
+            // Clear previous errors
+            document.getElementById('name_error').textContent = '';
+            document.getElementById('email_error').textContent = '';
+            document.getElementById('message_error').textContent = '';
+
+            const name = document.getElementById('name').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const message = document.getElementById('message').value.trim();
+
+
+            let is_valid = true;
+
+            if (name.length < 2) {
+                document.getElementById('name_error').textContent = 'name must be at least 2 characters long.';
+                is_valid = false;
+            }
+
+            const email_pattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!email_pattern.test(email)) {
+                document.getElementById('email_error').textContent = 'please enter a valid email address.';
+                is_valid = false;
+            }
+
+            if (message.length < 10) {
+                document.getElementById('message_error').textContent = 'message must be at least 10 characters long.';
+                is_valid = false;
+            }
+
+            if (is_valid) {
+                document.getElementById('form_success').style.display = 'block';
+                this.reset();
+                alert('tthank you for your message! i will get back to you soon.');
+
+                setTimeout(function() { // Hide success message after 5 seconds
+                    document.getElementById('form_success').style.display = 'none';
+                }, 5000);
+            }
+
+
+        });
+
+
+        // Real-time email validation
+        document.getElementById('email').addEventListener('input', function() {
+            const email = this.value.trim();
+            const email_pattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+            if (email.length > 0 && !email_pattern.test(email)) {
+                this.style.borderColor = 'red';
+            } else {
+                this.style.borderColor = '';
+            }
+
+
+        });
+
+
+    </script>
+
+
+</body>
+</html>
